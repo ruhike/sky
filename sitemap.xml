@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sky.ruhike.com/air/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://sky.ruhike.com/en/air/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/en/events/etaaquariids/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/en/events/geminids/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/en/events/</loc><lastmod>2026-12-31</lastmod></url>
@@ -12,6 +14,8 @@
   <url><loc>https://sky.ruhike.com/en/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/en/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/en/routes/xihubiaoyi/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://sky.ruhike.com/en/stars/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://sky.ruhike.com/en/weather/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/events/etaaquariids/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/events/geminids/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/events/</loc><lastmod>2026-12-31</lastmod></url>
@@ -24,4 +28,6 @@
   <url><loc>https://sky.ruhike.com/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://sky.ruhike.com/routes/xihubiaoyi/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://sky.ruhike.com/stars/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://sky.ruhike.com/weather/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
